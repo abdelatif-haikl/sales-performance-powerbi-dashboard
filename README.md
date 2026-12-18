@@ -1,5 +1,7 @@
 # Sales Performance Dashboard — Power BI
 
+![Sales Performance Dashboard](dashboard-preview.png)
+
 A Power BI dashboard that answers one question: where do sales and profit actually come from, by item and by state?
 
 ## What it shows
